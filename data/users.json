@@ -1,0 +1,20 @@
+{
+    "fazil": {
+        "password": "4654d793972c3b6a1d48fb0ab58d9cb0de46c3d33d605f9222c283dfaa12d420",
+        "email": "fazkk@gmail.com",
+        "created_date": "2025-09-07 16:57:28",
+        "trips": []
+    },
+    "fazil12": {
+        "password": "82e1c47fdf4b7d52a0ad8d182f9ff46cba0f10a00891b18ccfd13194e47aa935",
+        "email": "fazil@gmail.com",
+        "created_date": "2025-09-07 16:58:04",
+        "trips": []
+    },
+    "varun": {
+        "password": "ea6c44aaf45f7f9a473962ec3c2372b312e91224befe88aff17dcb4898db2bf6",
+        "email": "varun21@gmail.com",
+        "created_date": "2025-09-07 16:59:05",
+        "trips": []
+    }
+}
